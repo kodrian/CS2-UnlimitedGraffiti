@@ -1,0 +1,282 @@
+[
+  {
+    "Name": "Blood Boiler",
+    "Id": 1653,
+    "TintId": 0
+  },
+  {
+    "Name": "Chabo",
+    "Id": 1654,
+    "TintId": 0
+  },
+  {
+    "Name": "Drug War Veteran",
+    "Id": 1655,
+    "TintId": 0
+  },
+  {
+    "Name": "Flickshot",
+    "Id": 1656,
+    "TintId": 0
+  },
+  {
+    "Name": "Hamster Hawk",
+    "Id": 1657,
+    "TintId": 0
+  },
+  {
+    "Name": "Ivette",
+    "Id": 1658,
+    "TintId": 0
+  },
+  {
+    "Name": "Kawaii Killer CT",
+    "Id": 1659,
+    "TintId": 0
+  },
+  {
+    "Name": "Kawaii Killer Terrorist",
+    "Id": 1660,
+    "TintId": 0
+  },
+  {
+    "Name": "Martha",
+    "Id": 1661,
+    "TintId": 0
+  },
+  {
+    "Name": "Old School",
+    "Id": 1662,
+    "TintId": 0
+  },
+  {
+    "Name": "Pocket BBQ",
+    "Id": 1663,
+    "TintId": 0
+  },
+  {
+    "Name": "Rekt",
+    "Id": 1664,
+    "TintId": 0
+  },
+  {
+    "Name": "Shave Master",
+    "Id": 1665,
+    "TintId": 0
+  },
+  {
+    "Name": "Shooting Star Return",
+    "Id": 1666,
+    "TintId": 0
+  },
+  {
+    "Name": "Rising Skull",
+    "Id": 1667,
+    "TintId": 0
+  },
+  {
+    "Name": "Tamara",
+    "Id": 1668,
+    "TintId": 0
+  },
+  {
+    "Name": "Unicorn",
+    "Id": 1669,
+    "TintId": 0
+  },
+  {
+    "Name": "Winged Defuser",
+    "Id": 1670,
+    "TintId": 0
+  },
+  {
+    "Name": "Ace",
+    "Id": 1671,
+    "TintId": 0
+  },
+  {
+    "Name": "Banana",
+    "Id": 1672,
+    "TintId": 0
+  },
+  {
+    "Name": "Cerberus",
+    "Id": 1673,
+    "TintId": 0
+  },
+  {
+    "Name": "Clutch King",
+    "Id": 1674,
+    "TintId": 0
+  },
+  {
+    "Name": "Crown",
+    "Id": 1675,
+    "TintId": 0
+  },
+  {
+    "Name": "Guardian",
+    "Id": 1676,
+    "TintId": 0
+  },
+  {
+    "Name": "EZ",
+    "Id": 1677,
+    "TintId": 0
+  },
+  {
+    "Name": "Fire Serpent",
+    "Id": 1678,
+    "TintId": 0
+  },
+  {
+    "Name": "Howling Dawn",
+    "Id": 1679,
+    "TintId": 0
+  },
+  {
+    "Name": "Kisses",
+    "Id": 1680,
+    "TintId": 0
+  },
+  {
+    "Name": "Easy Peasy",
+    "Id": 1681,
+    "TintId": 0
+  },
+  {
+    "Name": "Nice Shot",
+    "Id": 1682,
+    "TintId": 0
+  },
+  {
+    "Name": "Phoenix",
+    "Id": 1683,
+    "TintId": 0
+  },
+  {
+    "Name": "Real MVP",
+    "Id": 1684,
+    "TintId": 0
+  },
+  {
+    "Name": "R.I.P.I.P.",
+    "Id": 1685,
+    "TintId": 0
+  },
+  {
+    "Name": "Skull n' Crosshairs",
+    "Id": 1686,
+    "TintId": 0
+  },
+  {
+    "Name": "Welcome to the Clutch",
+    "Id": 1687,
+    "TintId": 0
+  },
+  {
+    "Name": "Wings",
+    "Id": 1688,
+    "TintId": 0
+  },
+  {
+    "Name": "Fnatic | Paris 2023",
+    "Id": 6708,
+    "TintId": 0
+  },
+  {
+    "Name": "Heroic | Paris 2023",
+    "Id": 6712,
+    "TintId": 0
+  },
+  {
+    "Name": "Bad News Eagles | Paris 2023",
+    "Id": 6713,
+    "TintId": 0
+  },
+  {
+    "Name": "Ninjas in Pyjamas | Paris 2023",
+    "Id": 6716,
+    "TintId": 0
+  },
+  {
+    "Name": "Team Liquid | Paris 2023",
+    "Id": 6724,
+    "TintId": 0
+  },
+  {
+    "Name": "ENCE | Paris 2023",
+    "Id": 6726,
+    "TintId": 0
+  },
+  {
+    "Name": "Natus Vincere | Cologne 2026",
+    "Id": 10502,
+    "TintId": 0
+  },
+  {
+    "Name": "FaZe Clan | Budapest 2025",
+    "Id": 9638,
+    "TintId": 0
+  },
+  {
+    "Name": "Team Spirit | Cologne 2026",
+    "Id": 10510,
+    "TintId": 0
+  },
+  {
+    "Name": "Vitality | Cologne 2026",
+    "Id": 10501,
+    "TintId": 0
+  },
+  {
+    "Name": "G2 esports | Cologne 2026",
+    "Id": 10512,
+    "TintId": 0
+  },
+  {
+    "Name": "MOUZ | Cologne 2026",
+    "Id": 10508,
+    "TintId": 0
+  },
+  {
+    "Name": "Falcons | Cologne 2026",
+    "Id": 10503,
+    "TintId": 0
+  },
+  {
+    "Name": "FURIA | Cologne 2026",
+    "Id": 10507,
+    "TintId": 0
+  },
+  {
+    "Name": "Recoil MAC-10 (Jungle Green)",
+    "Id": 4640,
+    "TintId": 8
+  },
+  {
+    "Name": "Recoil AK-47 (Battle Green)",
+    "Id": 4631,
+    "TintId": 7
+  },
+  {
+    "Name": "Recoil UMP-45 (War Pig Pink)",
+    "Id": 4645,
+    "TintId": 18
+  },
+  {
+    "Name": "Recoil MP7 (Monster Purple)",
+    "Id": 4641,
+    "TintId": 15
+  },
+  {
+    "Name": "Recoil PP-Bizon (Wire Blue)",
+    "Id": 4634,
+    "TintId": 11
+  },
+  {
+    "Name": "Recoil M4A1-S (Desert Amber)",
+    "Id": 4638,
+    "TintId": 5
+  }
+]
